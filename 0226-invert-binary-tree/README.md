@@ -1,0 +1,1 @@
+Returned a node, not a number. Base case, ask what do you want each node to do and then combine
