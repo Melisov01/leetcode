@@ -1,0 +1,1 @@
+Each node records left + right (no need to subtract 2) as a possible best path, but still pushes its depth up so other nodes can build their paths.
