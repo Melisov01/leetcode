@@ -1,0 +1,1 @@
+Always ask "bigger than what?": compare the node with the p and q I was given, not with its children
