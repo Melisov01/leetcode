@@ -1,0 +1,1 @@
+A parameter is a normal variable, so I can change it for the child or pass it on as it is
